@@ -1,0 +1,42 @@
+export const site = {
+  name: 'Canton Family Dentistry',
+  shortName: 'Canton Family Dentistry',
+  founded: 1974,
+  yearsServing: new Date().getFullYear() - 1974,
+  ownerSince: 2024,
+  tagline: 'Brighter smiles, kept simple.',
+  promise:
+    'Independently owned, family-led dental care — serving Canton and surrounding communities for over 50 years.',
+  phone: '(330) 453-8787',
+  phoneHref: 'tel:+13304538787',
+  fax: '(330) 453-9292',
+  email: 'Info@cantonfamilydentistryinc.com',
+  emailHref: 'mailto:Info@cantonfamilydentistryinc.com',
+  address: {
+    line1: '603 13th Street NW',
+    city: 'Canton',
+    state: 'OH',
+    zip: '44703',
+    note: 'Conveniently off Cleveland Avenue.',
+  },
+  hours: [
+    { day: 'Mon', range: '9:00 AM – 5:00 PM' },
+    { day: 'Tue', range: '9:00 AM – 5:00 PM' },
+    { day: 'Wed', range: '9:00 AM – 5:00 PM' },
+    { day: 'Thu', range: '9:00 AM – 5:00 PM' },
+    { day: 'Fri', range: 'Closed' },
+    { day: 'Sat', range: 'Closed' },
+    { day: 'Sun', range: 'Closed' },
+  ],
+  social: {
+    facebook: 'https://www.facebook.com/',
+    google: 'https://www.google.com/maps',
+  },
+  nav: [
+    { label: 'Care', href: '/#care' },
+    { label: 'Team', href: '/#team' },
+    { label: 'Stories', href: '/#stories' },
+    { label: 'New patients', href: '/#new-patients' },
+    { label: 'Contact', href: '/contact' },
+  ],
+} as const;
